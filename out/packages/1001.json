@@ -1,0 +1,39 @@
+{
+    "record_id": "1001",
+    "generated_at": "2026-07-05T08:29:48.254856Z",
+    "owner": "John Doe",
+    "loan_amount": 25000,
+    "summary": "\nLoan Application Summary for ID #1001 - Owner John Doe is seeking a loan of $25,000 with the repayment deadline set on July 10th, 2026. The borrower's annual income stands at $80,000 and this application falls under the 'Normal Application' category without any special considerations or additional notes provided in the current document.\n\n\nPrompt Version: v2.0 (More Diff0m)",
+    "approval": {
+        "current_state": "delivered",
+        "history": [
+            {
+                "state": "draft",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T08:27:52.097789Z",
+                "reason": null
+            },
+            {
+                "state": "in_review",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T08:27:52.099702Z",
+                "reason": null
+            },
+            {
+                "state": "approved",
+                "actor": "VerifierAgent",
+                "ts": "2026-07-05T08:29:48.251858Z",
+                "reason": null
+            },
+            {
+                "state": "delivered",
+                "actor": "DeliveryAgent",
+                "ts": "2026-07-05T08:29:48.251858Z",
+                "reason": null
+            }
+        ]
+    },
+    "trace": {
+        "file": "out/traces/1001.json"
+    }
+}

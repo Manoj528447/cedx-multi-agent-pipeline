@@ -1,0 +1,45 @@
+{
+    "record_id": "REC-004",
+    "generated_at": "2026-07-05T12:00:43.300499Z",
+    "owner": "d.kapoor",
+    "amount": 6100,
+    "category": "REPORT",
+    "version": 1,
+    "notes": "Monthly report bundle.",
+    "summary": "Summary: Owner D. Kapoor is responsible for a monthly REPORT due by August 1, 2curing an amount of $6,100 in version 1 as per the operational record ID REC-004. The report bundle includes various documents and data analyses pertinent to enterprise operations.",
+    "approval": {
+        "current_state": "delivered",
+        "history": [
+            {
+                "state": "draft",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T11:59:33.034107Z",
+                "reason": null
+            },
+            {
+                "state": "in_review",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T11:59:33.037105Z",
+                "reason": null
+            },
+            {
+                "state": "approved",
+                "actor": "VerifierAgent",
+                "ts": "2026-07-05T12:00:43.296500Z",
+                "reason": null
+            },
+            {
+                "state": "delivered",
+                "actor": "DeliveryAgent",
+                "ts": "2026-07-05T12:00:43.296500Z",
+                "reason": null
+            }
+        ]
+    },
+    "trace": {
+        "file": "out/traces/REC-004.json"
+    },
+    "transcript": {
+        "file": "out/transcripts/REC-004.json"
+    }
+}

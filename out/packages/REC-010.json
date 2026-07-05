@@ -1,0 +1,45 @@
+{
+    "record_id": "REC-010",
+    "generated_at": "2026-07-05T17:36:42.809393Z",
+    "owner": "j.cohen",
+    "amount": 5100.0,
+    "category": "INTAKE",
+    "version": 1,
+    "notes": "Intake complete.",
+    "summary": "Business Summary:\n\nThis intake represents the acquisition of 5100.0 units for [Entity Name]. The intake is complete and will be processed as part of the enterprise operations workflow.\n",
+    "approval": {
+        "current_state": "delivered",
+        "history": [
+            {
+                "state": "draft",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T17:36:10.039399Z",
+                "reason": null
+            },
+            {
+                "state": "in_review",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T17:36:10.069812Z",
+                "reason": null
+            },
+            {
+                "state": "approved",
+                "actor": "VerifierAgent",
+                "ts": "2026-07-05T17:36:42.733438Z",
+                "reason": null
+            },
+            {
+                "state": "delivered",
+                "actor": "DeliveryAgent",
+                "ts": "2026-07-05T17:36:42.733438Z",
+                "reason": null
+            }
+        ]
+    },
+    "trace": {
+        "file": "out/traces/REC-010.json"
+    },
+    "transcript": {
+        "file": "out/transcripts/REC-010.json"
+    }
+}

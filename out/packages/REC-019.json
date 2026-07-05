@@ -1,0 +1,45 @@
+{
+    "record_id": "REC-019",
+    "generated_at": "2026-07-05T17:39:23.198202Z",
+    "owner": "s.haque",
+    "amount": 4850,
+    "category": "ONBOARDING",
+    "version": 1,
+    "notes": "Onboarding pack complete.",
+    "summary": "Onboarding pack completed.\n",
+    "approval": {
+        "current_state": "delivered",
+        "history": [
+            {
+                "state": "draft",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T17:38:51.325744Z",
+                "reason": null
+            },
+            {
+                "state": "in_review",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T17:38:51.328734Z",
+                "reason": null
+            },
+            {
+                "state": "approved",
+                "actor": "VerifierAgent",
+                "ts": "2026-07-05T17:39:23.194204Z",
+                "reason": null
+            },
+            {
+                "state": "delivered",
+                "actor": "DeliveryAgent",
+                "ts": "2026-07-05T17:39:23.194204Z",
+                "reason": null
+            }
+        ]
+    },
+    "trace": {
+        "file": "out/traces/REC-019.json"
+    },
+    "transcript": {
+        "file": "out/transcripts/REC-019.json"
+    }
+}

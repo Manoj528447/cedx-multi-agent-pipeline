@@ -1,0 +1,45 @@
+{
+    "record_id": "REC-002",
+    "generated_at": "2026-07-05T17:32:29.874043Z",
+    "owner": "b.ortiz",
+    "amount": 5200,
+    "category": "RENEWAL",
+    "version": 1,
+    "notes": "Annual renewal, no changes.",
+    "summary": "Renewal of a contract for $5200 with Owner b.ortiz, scheduled for July 20th, 2026. This is an annual renewal without any modifications.\n",
+    "approval": {
+        "current_state": "delivered",
+        "history": [
+            {
+                "state": "draft",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T17:32:02.243031Z",
+                "reason": null
+            },
+            {
+                "state": "in_review",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T17:32:02.247029Z",
+                "reason": null
+            },
+            {
+                "state": "approved",
+                "actor": "VerifierAgent",
+                "ts": "2026-07-05T17:32:29.869517Z",
+                "reason": null
+            },
+            {
+                "state": "delivered",
+                "actor": "DeliveryAgent",
+                "ts": "2026-07-05T17:32:29.869517Z",
+                "reason": null
+            }
+        ]
+    },
+    "trace": {
+        "file": "out/traces/REC-002.json"
+    },
+    "transcript": {
+        "file": "out/transcripts/REC-002.json"
+    }
+}

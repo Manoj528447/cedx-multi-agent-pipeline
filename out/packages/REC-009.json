@@ -1,0 +1,45 @@
+{
+    "record_id": "REC-009",
+    "generated_at": "2026-07-05T17:36:09.902478Z",
+    "owner": "i.rossi",
+    "amount": 4600,
+    "category": "ONBOARDING",
+    "version": 1,
+    "notes": "Onboarding, signed pack attached.",
+    "summary": "Onboarding package received for onboarding process. Amount is $4600.\n",
+    "approval": {
+        "current_state": "delivered",
+        "history": [
+            {
+                "state": "draft",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T17:35:34.524330Z",
+                "reason": null
+            },
+            {
+                "state": "in_review",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T17:35:34.526329Z",
+                "reason": null
+            },
+            {
+                "state": "approved",
+                "actor": "VerifierAgent",
+                "ts": "2026-07-05T17:36:09.898479Z",
+                "reason": null
+            },
+            {
+                "state": "delivered",
+                "actor": "DeliveryAgent",
+                "ts": "2026-07-05T17:36:09.898479Z",
+                "reason": null
+            }
+        ]
+    },
+    "trace": {
+        "file": "out/traces/REC-009.json"
+    },
+    "transcript": {
+        "file": "out/transcripts/REC-009.json"
+    }
+}

@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  cedx-agent-fleet:
+    build: .
+
+    container_name: cedx-agent-fleet
+
+    env_file:
+      - .env
+
+    volumes:
+      - .:/app
+
+    command: python main.py

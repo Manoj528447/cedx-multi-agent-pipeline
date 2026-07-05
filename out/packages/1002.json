@@ -1,0 +1,39 @@
+{
+    "record_id": "1002",
+    "generated_at": "2026-07-05T08:31:31.297077Z",
+    "owner": "Alice",
+    "loan_amount": 60000,
+    "summary": "\nLoan Application Summary for ID #1002 - Owner Alice (Classified as VIP Customer)  \n\n- Loan Amount Requested: $60,000 with a repayment deadline of July 15, 2026.   \n\n- Borrower's Annual Income: $150,000    \n\nThis application is currently under review by our loan analysis team to assess the borrower’s creditworthiness and ability to repay based on their income level relative to the requested loan amount. As a VIP customer, Alice will receive expedited service in accordance with her status within our client base.",
+    "approval": {
+        "current_state": "delivered",
+        "history": [
+            {
+                "state": "draft",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T08:29:48.341806Z",
+                "reason": null
+            },
+            {
+                "state": "in_review",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T08:29:48.344804Z",
+                "reason": null
+            },
+            {
+                "state": "approved",
+                "actor": "VerifierAgent",
+                "ts": "2026-07-05T08:31:31.293079Z",
+                "reason": null
+            },
+            {
+                "state": "delivered",
+                "actor": "DeliveryAgent",
+                "ts": "2026-07-05T08:31:31.293079Z",
+                "reason": null
+            }
+        ]
+    },
+    "trace": {
+        "file": "out/traces/1002.json"
+    }
+}

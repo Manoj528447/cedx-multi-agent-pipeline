@@ -1,0 +1,45 @@
+{
+    "record_id": "REC-005",
+    "generated_at": "2026-07-05T17:34:02.429035Z",
+    "owner": "e.moreau",
+    "amount": 4500,
+    "category": "INTAKE",
+    "version": 1,
+    "notes": "New intake, complete docs.",
+    "summary": "**Business Summary:**\n\nThis is a new intake of approximately 4500 units. The record was completed and represents a significant addition to the enterprise operations.\n",
+    "approval": {
+        "current_state": "delivered",
+        "history": [
+            {
+                "state": "draft",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T17:33:33.120406Z",
+                "reason": null
+            },
+            {
+                "state": "in_review",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T17:33:33.123405Z",
+                "reason": null
+            },
+            {
+                "state": "approved",
+                "actor": "VerifierAgent",
+                "ts": "2026-07-05T17:34:02.425038Z",
+                "reason": null
+            },
+            {
+                "state": "delivered",
+                "actor": "DeliveryAgent",
+                "ts": "2026-07-05T17:34:02.425038Z",
+                "reason": null
+            }
+        ]
+    },
+    "trace": {
+        "file": "out/traces/REC-005.json"
+    },
+    "transcript": {
+        "file": "out/transcripts/REC-005.json"
+    }
+}

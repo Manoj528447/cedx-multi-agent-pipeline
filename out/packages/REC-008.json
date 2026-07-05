@@ -1,0 +1,45 @@
+{
+    "record_id": "REC-008",
+    "generated_at": "2026-07-05T12:03:22.322182Z",
+    "owner": "h.iqbal",
+    "amount": 5000,
+    "category": "REPORT",
+    "version": 1,
+    "notes": "Routine report.",
+    "summary": "Summary: Owner h.iqbal is responsible for a routine Report with an amount of $50cur due by the deadline of August 5th, 2026. The report version currently stands at 1. No additional notes are provided beyond this basic information about its purpose and financial aspect.",
+    "approval": {
+        "current_state": "delivered",
+        "history": [
+            {
+                "state": "draft",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T12:01:49.405296Z",
+                "reason": null
+            },
+            {
+                "state": "in_review",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T12:01:49.408294Z",
+                "reason": null
+            },
+            {
+                "state": "approved",
+                "actor": "VerifierAgent",
+                "ts": "2026-07-05T12:03:22.309189Z",
+                "reason": null
+            },
+            {
+                "state": "delivered",
+                "actor": "DeliveryAgent",
+                "ts": "2026-07-05T12:03:22.309189Z",
+                "reason": null
+            }
+        ]
+    },
+    "trace": {
+        "file": "out/traces/REC-008.json"
+    },
+    "transcript": {
+        "file": "out/transcripts/REC-008.json"
+    }
+}

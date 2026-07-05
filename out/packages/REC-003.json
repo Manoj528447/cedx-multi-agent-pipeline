@@ -1,0 +1,45 @@
+{
+    "record_id": "REC-003",
+    "generated_at": "2026-07-05T17:33:03.263020Z",
+    "owner": "c.nguyen",
+    "amount": 3900,
+    "category": "REVIEW",
+    "version": 1,
+    "notes": "Quarterly review pack.",
+    "summary": "Business Summary:\n\nThis is a quarterly review pack for [Company Name]. It’s a routine assessment of operational performance, focusing on key metrics and areas requiring attention. The review includes data related to [mention specific area if available - e.g., efficiency, cost control, compliance].  The purpose of this review is to identify trends, potential risks, and opportunities for improvement within the organization.\n",
+    "approval": {
+        "current_state": "delivered",
+        "history": [
+            {
+                "state": "draft",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T17:32:29.904028Z",
+                "reason": null
+            },
+            {
+                "state": "in_review",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T17:32:29.906026Z",
+                "reason": null
+            },
+            {
+                "state": "approved",
+                "actor": "VerifierAgent",
+                "ts": "2026-07-05T17:33:03.260020Z",
+                "reason": null
+            },
+            {
+                "state": "delivered",
+                "actor": "DeliveryAgent",
+                "ts": "2026-07-05T17:33:03.260020Z",
+                "reason": null
+            }
+        ]
+    },
+    "trace": {
+        "file": "out/traces/REC-003.json"
+    },
+    "transcript": {
+        "file": "out/transcripts/REC-003.json"
+    }
+}

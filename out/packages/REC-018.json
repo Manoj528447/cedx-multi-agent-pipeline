@@ -1,0 +1,45 @@
+{
+    "record_id": "REC-018",
+    "generated_at": "2026-07-05T12:48:07.393300Z",
+    "owner": "r.ferreira",
+    "amount": 5150,
+    "category": "REVIEW",
+    "version": 1,
+    "notes": "Routine review.",
+    "summary": "Summary: Record REC-018 is a routine operational task assigned to r.ferreira with the deadline of August 3rd, 2026. The record pertains to review operations and has an associated amount of $5150 as indicated in version 1 of its history.\n\nPrompt Version: v2.0 (More Diffnerical)",
+    "approval": {
+        "current_state": "delivered",
+        "history": [
+            {
+                "state": "draft",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T12:08:33.243510Z",
+                "reason": null
+            },
+            {
+                "state": "in_review",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T12:08:33.246509Z",
+                "reason": null
+            },
+            {
+                "state": "approved",
+                "actor": "VerifierAgent",
+                "ts": "2026-07-05T12:48:07.382307Z",
+                "reason": null
+            },
+            {
+                "state": "delivered",
+                "actor": "DeliveryAgent",
+                "ts": "2026-07-05T12:48:07.383313Z",
+                "reason": null
+            }
+        ]
+    },
+    "trace": {
+        "file": "out/traces/REC-018.json"
+    },
+    "transcript": {
+        "file": "out/transcripts/REC-018.json"
+    }
+}

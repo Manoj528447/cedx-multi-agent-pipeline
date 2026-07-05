@@ -1,0 +1,45 @@
+{
+    "record_id": "REC-006",
+    "generated_at": "2026-07-05T17:34:34.902987Z",
+    "owner": "f.haddad",
+    "amount": 5300.0,
+    "category": "RENEWAL",
+    "version": 1,
+    "notes": "Renewal with minor scope bump.",
+    "summary": "Renewals are being processed for a renewal of $5,300.00. The record is currently in version 1.\n",
+    "approval": {
+        "current_state": "delivered",
+        "history": [
+            {
+                "state": "draft",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T17:34:02.468925Z",
+                "reason": null
+            },
+            {
+                "state": "in_review",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T17:34:02.472924Z",
+                "reason": null
+            },
+            {
+                "state": "approved",
+                "actor": "VerifierAgent",
+                "ts": "2026-07-05T17:34:34.900987Z",
+                "reason": null
+            },
+            {
+                "state": "delivered",
+                "actor": "DeliveryAgent",
+                "ts": "2026-07-05T17:34:34.900987Z",
+                "reason": null
+            }
+        ]
+    },
+    "trace": {
+        "file": "out/traces/REC-006.json"
+    },
+    "transcript": {
+        "file": "out/transcripts/REC-006.json"
+    }
+}

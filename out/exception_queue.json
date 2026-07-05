@@ -1,0 +1,22 @@
+[
+    {
+        "record_id": "REC-004",
+        "owner": "d.kapoor",
+        "reason": "The summary invents facts not present in the record."
+    },
+    {
+        "record_id": "REC-008",
+        "owner": "h.iqbal",
+        "reason": "The summary contains an invented fact (the category) and lacks required fields (amount, owner)."
+    },
+    {
+        "record_id": "REC-018",
+        "owner": "r.ferreira",
+        "reason": "The summary contains an invented fact (Routine business review) and contradicts the provided operational record, which includes a specific amount ($5150)."
+    },
+    {
+        "record_id": "REC-020",
+        "owner": "t.novak",
+        "reason": "The generated summary contains a fabricated fact (August 2026) and contradicts the provided operational record, specifically regarding the 'amount' field which is null."
+    }
+]

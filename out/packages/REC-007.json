@@ -1,0 +1,45 @@
+{
+    "record_id": "REC-007",
+    "generated_at": "2026-07-05T17:35:06.492300Z",
+    "owner": "g.silva",
+    "amount": 4700.0,
+    "category": "REVIEW",
+    "version": 1,
+    "notes": "Standard review, all inputs present.",
+    "summary": "Review of REC-007. Amount is $4700.0. The record is for a business operation and was created on July 22, 2026. It’s a standard review with no input data provided.\n",
+    "approval": {
+        "current_state": "delivered",
+        "history": [
+            {
+                "state": "draft",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T17:34:35.106147Z",
+                "reason": null
+            },
+            {
+                "state": "in_review",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T17:34:35.285260Z",
+                "reason": null
+            },
+            {
+                "state": "approved",
+                "actor": "VerifierAgent",
+                "ts": "2026-07-05T17:35:06.489301Z",
+                "reason": null
+            },
+            {
+                "state": "delivered",
+                "actor": "DeliveryAgent",
+                "ts": "2026-07-05T17:35:06.489301Z",
+                "reason": null
+            }
+        ]
+    },
+    "trace": {
+        "file": "out/traces/REC-007.json"
+    },
+    "transcript": {
+        "file": "out/transcripts/REC-007.json"
+    }
+}

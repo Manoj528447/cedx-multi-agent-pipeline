@@ -1,0 +1,45 @@
+{
+    "record_id": "REC-001",
+    "generated_at": "2026-07-05T17:32:02.192061Z",
+    "owner": "a.shah",
+    "amount": 4800,
+    "category": "ONBOARDING",
+    "version": 1,
+    "notes": "Standard new-client setup.",
+    "summary": "Business Summary:\n\nThis record represents the onboarding of a new client, requiring standard new-client setup procedures. The amount is $4800. This is part of an ongoing onboarding process for a new client.\n",
+    "approval": {
+        "current_state": "delivered",
+        "history": [
+            {
+                "state": "draft",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T17:31:24.767220Z",
+                "reason": null
+            },
+            {
+                "state": "in_review",
+                "actor": "WorkerAgent",
+                "ts": "2026-07-05T17:31:24.770145Z",
+                "reason": null
+            },
+            {
+                "state": "approved",
+                "actor": "VerifierAgent",
+                "ts": "2026-07-05T17:32:02.165076Z",
+                "reason": null
+            },
+            {
+                "state": "delivered",
+                "actor": "DeliveryAgent",
+                "ts": "2026-07-05T17:32:02.165076Z",
+                "reason": null
+            }
+        ]
+    },
+    "trace": {
+        "file": "out/traces/REC-001.json"
+    },
+    "transcript": {
+        "file": "out/transcripts/REC-001.json"
+    }
+}

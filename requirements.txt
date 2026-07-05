@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pydantic>=2.7
+pydantic-ai
+sqlalchemy
+aiosqlite
+openai
+python-dotenv
+structlog
+ollama
+PyMuPDF
+email-validator
+orjson
+httpx
+pytest
+pydantic-settings
